@@ -10,9 +10,23 @@ The complete dataset contains 74 heterogeneous air combat scenarios consisting o
 ## Supplementary Videos
 
 The mission execution videos used for dataset generation are available in the `Mission Videos` folder. These videos illustrate the behavior of each mission and provide visual verification of the generated trajectories.
-<video src="Mission Videos/Sky Sentinel Strike.mp4" controls width="700"></video>
+## Mission Demonstration
 
-> **Note:** Detailed demonstration videos can also be accessed here:https://github.com/Nagaranikavin/Heterogeneous-Team-Intent-Dataset/tree/main/Mission%20Videos
+### Mission 1: Strike Sentinel Strike (SSS)
+https://github.com/user-attachments/assets/75983505-96bd-4272-8f6f-9218579405db
+
+
+### Mission 2: Escort Penetration Strike (EPS)
+https://github.com/user-attachments/assets/f84164a2-4b1c-48c4-8a54-6ed832e41430
+
+### Mission 3: Anti-ship Strike (ASS)
+https://github.com/user-attachments/assets/ccded595-2e83-401a-bdd5-ee20a3bc1b5d
+
+### Mission 4: Reconnaissance (Recon)
+https://github.com/user-attachments/assets/6c58e7a9-f612-4aae-934f-ec92b94d10d4
+
+
+> **Note:** Demonstration videos can also be downloaded here:https://github.com/Nagaranikavin/Heterogeneous-Team-Intent-Dataset/tree/main/Mission%20Videos
 ## Dataset Overview
 
 ![Heterogeneous_Team_Intent Dataset](images/dataset_overview.png)
